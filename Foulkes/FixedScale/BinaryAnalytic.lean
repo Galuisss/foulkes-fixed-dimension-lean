@@ -1,0 +1,5 @@
+import Foulkes.FixedScale.BinaryGaussian
+import Foulkes.FixedScale.BinaryGroupFourier
+import Foulkes.FixedScale.BinaryInnerArc
+import Foulkes.FixedScale.BinaryMatching
+import Foulkes.FixedScale.BinarySchurMajorant
